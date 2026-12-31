@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Space Exploration - Links</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrapper">
+    <header>
+      <h1>Space Exploration</h1>
+      <p>External links to Wikipedia and YouTube, plus a simple feedback form.</p>
+    </header>
+
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="missions.html">Missions</a>
+      <a href="solar-system.html">Solar System</a>
+      <a href="resources.html" class="active">Links</a>
+    </nav>
+
+    <main>
+      <h2>Wikipedia Links</h2>
+      <div class="box">
+        <ul class="home-list" style="margin-bottom: 0;">
+          <li><a href="https://en.wikipedia.org/wiki/Space_exploration" target="_blank" rel="noopener noreferrer">Space exploration</a> - General history and timeline</li>
+          <li><a href="https://en.wikipedia.org/wiki/Apollo_11" target="_blank" rel="noopener noreferrer">Apollo 11</a> - 1969 Moon landing</li>
+          <li><a href="https://en.wikipedia.org/wiki/International_Space_Station" target="_blank" rel="noopener noreferrer">International Space Station</a> - Living and working in orbit</li>
+          <li><a href="https://en.wikipedia.org/wiki/Mars_rover" target="_blank" rel="noopener noreferrer">Mars rover</a> - Overview of Mars rovers</li>
+          <li><a href="https://en.wikipedia.org/wiki/James_Webb_Space_Telescope" target="_blank" rel="noopener noreferrer">James Webb Space Telescope</a> - Source of our background photo</li>
+        </ul>
+      </div>
+
+      <h2>YouTube Links</h2>
+      <div class="box">
+        <a href="https://www.youtube.com/@NASA" target="_blank" rel="noopener noreferrer" class="btn btn-yt">NASA Channel</a>
+        <a href="https://www.youtube.com/results?search_query=NASA+James+Webb+first+images" target="_blank" rel="noopener noreferrer" class="btn btn-yt">JWST Videos</a>
+        <a href="https://www.youtube.com/results?search_query=NASA+live+International+Space+Station+Earth" target="_blank" rel="noopener noreferrer" class="btn btn-yt">ISS Live View</a>
+        <a href="https://www.youtube.com/results?search_query=NASA+Apollo+11+moonwalk+restored" target="_blank" rel="noopener noreferrer" class="btn btn-yt">Apollo 11 Footage</a>
+      </div>
+
+      <h2>Simple Feedback Form</h2>
+      <div class="box">
+        <form action="#" method="get">
+          <label for="name">Name:</label>
+          <input type="text" id="name" name="name" placeholder="Your name">
+
+          <label for="topic">Favorite Topic:</label>
+          <select id="topic" name="topic">
+            <option value="apollo">Apollo 11</option>
+            <option value="iss">International Space Station</option>
+            <option value="mars">Mars Rovers</option>
+            <option value="planets">Solar System</option>
+          </select>
+
+          <label for="comment">Comment:</label>
+          <textarea id="comment" name="comment" rows="3" placeholder="Write something..."></textarea>
+
+          <br>
+          <button type="submit" class="btn">Submit</button>
+          <a href="index.html" class="btn btn-wiki">Back to Home</a>
+        </form>
+      </div>
+    </main>
+
+    <footer>
+      Space Exploration Mini Project &bull; <a href="index.html">Home</a>
+    </footer>
+  </div>
+</body>
+</html>
